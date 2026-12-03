@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-02 09:17:27 JST",
-  "data_date": "2026-09-09",
+  "updated_at": "2026-12-03 13:40:58 JST",
+  "data_date": "2026-09-10",
   "count": 223,
   "errors": [],
   "stocks": [
@@ -151,7 +151,7 @@
       "close": null,
       "per": null,
       "pbr": null,
-      "roe": null,
+      "roe": "",
       "net_sales": null,
       "operating_profit": null,
       "net_income": null,
@@ -361,7 +361,7 @@
       "close": null,
       "per": null,
       "pbr": null,
-      "roe": "",
+      "roe": null,
       "net_sales": null,
       "operating_profit": null,
       "net_income": null,
